@@ -1,3 +1,5 @@
+![Nightfall](./nightfall.png)
+
 ## 정동근 · Donggeun Jeong
 
 I study English Language and Literature at Sungkyunkwan University. As a teaching assistant, I saw how much time went into preparing workbooks. I used AI coding tools to build a document checker and a production workflow that cut preparation time for 15 questions from about **75 to 20 minutes**.
