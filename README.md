@@ -28,7 +28,7 @@ Led a three-person team building a university admissions guide for young people 
 **[NotchAI](https://github.com/donggeun6669-cyber/NotchAI)** · [Recording states](https://github.com/donggeun6669-cyber/NotchAI/blob/main/docs/recording-states.png)  
 A MacBook notch app for tracking Claude Code and Codex tasks, recording lectures and transcribing audio locally.
 
-매일 쓰는 개인 도구입니다. 달력과 미리 알림을 연동했습니다. 강의 녹음에 실패하면 경고를 표시합니다. **단위 테스트 243개**.  
+매일 쓰는 개인 도구입니다. 달력과 미리 알림을 연동했습니다. 강의 녹음에 실패하면 경고를 표시합니다. **단위 테스트 243개 통과**(2026-11-09), [주간 일정 기능 병합](https://github.com/donggeun6669-cyber/NotchAI/pull/1) 시 249개 통과(2026-11-20).  
 `Swift` · `SwiftUI` · `AppKit` · `whisper.cpp`
 
 **[어울림 (Eoullim)](https://github.com/donggeun6669-cyber/eoullim)** · [Demo](https://eoullim-skku.vercel.app/#/about)  
